@@ -1,0 +1,16 @@
+body {
+  background: linear-gradient(
+      rgba(255,255,255,0.85),
+      rgba(255,255,255,0.85)
+    ),
+    url("./assets/904a8e7d-11c7-4393-a6bd-3a8ffff14071.png");
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.card {
+  border-radius: 18px;
+  border: none;
+}
